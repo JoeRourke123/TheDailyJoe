@@ -1,0 +1,21 @@
+### Test The Daily Joe API
+
+### Health Check
+GET http://localhost:8000/health
+
+###
+
+### Root endpoint
+GET http://localhost:8000/
+
+###
+
+### Generate Newsletter
+GET http://localhost:8000/generate-newsletter
+
+###
+
+### Download file (replace with actual filename)
+# GET http://localhost:8000/download/newsletter_1725558000.0.md
+
+###
